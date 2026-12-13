@@ -1,6 +1,6 @@
 cask "aibattery" do
-  version "3.6.0"
-  sha256 "f87903341a23e8f5642e15bd36463df685884b6697d491695bded11f9e34379d"
+  version "3.6.1"
+  sha256 "aefdbc70679b8ec3f6342e30a34500d67c4477de9486763c2001856b7d09f7f0"
 
   url "https://github.com/KyleNesium/AIBattery/releases/download/v#{version}/AIBattery.zip"
   name "AI Battery"
