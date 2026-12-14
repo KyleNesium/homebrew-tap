@@ -18,13 +18,17 @@ cask "aibattery" do
         writable_base:  :appdir
   end
 
-  zap trash: "~/Library/Preferences/com.KyleNesium.AIBattery.plist"
+  zap trash: [
+    "~/Library/Application Support/AIBattery",
+    "~/Library/Preferences/com.KyleNesium.AIBattery.plist",
+  ]
 
   caveats <<~EOS
-    AI Battery requires a Claude Code subscription with API access.
+    AI Battery shows Claude Code and Codex usage; it needs Claude Code and/or the Codex CLI.
 
     On first launch:
-    1. macOS may block the app — open System Settings → Privacy & Security → Open Anyway
-    2. Click "Always Allow" when prompted for Keychain access
+    1. Click "Always Allow" when prompted for Keychain access
+    2. Click the star in the menu bar and sign in
+    If macOS blocks the app: System Settings → Privacy & Security → Open Anyway
   EOS
 end
