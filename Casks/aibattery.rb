@@ -4,8 +4,8 @@ cask "aibattery" do
 
   url "https://github.com/KyleNesium/AIBattery/releases/download/v#{version}/AIBattery.zip"
   name "AI Battery"
-  desc "Claude Code rate limits, context health, and token usage in your menu bar"
-  homepage "https://github.com/KyleNesium/AIBattery"
+  desc "Claude Code and Codex rate limits, context health and token usage"
+  homepage "https://aibattery.dev/"
 
   depends_on macos: :ventura
 
